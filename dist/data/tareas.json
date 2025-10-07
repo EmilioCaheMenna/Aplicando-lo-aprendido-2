@@ -1,0 +1,15 @@
+[
+  {
+    "id": 97154,
+    "titulo": "hola",
+    "descripcion": "nad",
+    "archivo": null,
+    "fechaCreacion": "2025-10-07T00:53:55.335Z",
+    "fechaActualizacion": null,
+    "fechaVencimiento": "2030-05-09T00:00:00.000Z",
+    "fechaFinalizacion": null,
+    "finalizada": false,
+    "dificultad": "medio",
+    "estado": "pendiente"
+  }
+]
